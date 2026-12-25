@@ -18,6 +18,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![NiceGUI](https://shields.io)
 
 ### Current Projects
 - **[Project Management Tool](https://github.com/BariwuJhunnior/Project-Management-Tool):** A full stack Project Management Application. Contributions are welcomed.
